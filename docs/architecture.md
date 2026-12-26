@@ -31,7 +31,13 @@
                            │
                  runs/<id>/{result,comparison}.json + report.html
                            │
-                 CLI (typer/rich)   +   web dashboard (FastAPI + SSE + vis-network)
+                 CLI (typer/rich)   +   web dashboard (FastAPI + SSE)
+                                              │
+                         topology/inventory.py: per-device ports, findings,
+                         health score + tier  →  /api/devices, /api/quality
+                                              │
+                         SPA: KPI strip · 2D vis-network · 3D 3d-force-graph
+                              (three.js, tiered layers) · device access drawer
 ```
 
 ## Why this shape
